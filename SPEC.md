@@ -1,0 +1,1 @@
+I would like to build a Notational Velocity (https://notational.net/) clone. Please do a deep dive research into its unique functionalities first before building anything. Make it a web app with a server with full persistence.

@@ -1,0 +1,5 @@
+{
+  "title": "NV (Notational Velocity Web)",
+  "description": "Keyboard-first, modeless note app inspired by Notational Velocity. Single-user, Markdown, tags, full persistence.",
+  "icon": "icon.svg"
+}

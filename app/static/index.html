@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NV</title>
+  <link rel="stylesheet" href="/main.css" />
+  <style>body{opacity:0;transition:opacity .1s}body.ready{opacity:1}</style>
+  <script>
+    window.addEventListener('DOMContentLoaded', ()=> document.body.classList.add('ready'))
+  </script>
+  </head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">NV</div>
+      <input id="search" type="text" placeholder="Search or create…" autocomplete="off" />
+      <button id="layoutToggle" class="btn" title="Toggle layout (Alt+L)">Layout</button>
+    </header>
+    <div class="content">
+      <section class="list-pane">
+        <ul id="list" class="note-list"></ul>
+      </section>
+      <section class="editor-pane">
+        <div class="toolbar">
+          <span id="status" class="status">Saved</span>
+        </div>
+        <textarea id="editor" spellcheck="false"></textarea>
+      </section>
+    </div>
+  </div>
+  <script src="/main.js" type="module"></script>
+</body>
+</html>
